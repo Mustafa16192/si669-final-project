@@ -13,7 +13,7 @@ export default function Index() {
   }, []);
 
   if (seen === null) return <View style={{ flex: 1, justifyContent: 'center' }}>
-    <ActivityIndicator accessibilityLabel="Opening your kitchen" color={colors.green} />
+    <ActivityIndicator accessibilityLabel="Opening PantryShare" color={colors.green} />
   </View>;
-  return <Redirect href={seen ? '/inventory' : '/welcome'} />;
+  return <Redirect href={seen ? '/leftovers' : '/welcome'} />;
 }

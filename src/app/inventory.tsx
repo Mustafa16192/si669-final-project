@@ -111,7 +111,7 @@ export default function Inventory() {
 
     <Pressable accessibilityRole="button" onPress={() => router.replace('/welcome')}
       style={styles.replay}>
-      <Text style={styles.filterText}>Replay the dinner example</Text>
+      <Text style={styles.filterText}>Replay walkthrough</Text>
     </Pressable>
 
     <AddFoodSheet visible={sheet?.kind === 'add'} draft={sheet?.kind === 'add' ? sheet.draft : undefined}

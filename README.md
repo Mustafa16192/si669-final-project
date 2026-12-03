@@ -4,17 +4,15 @@ PantryShare helps neighbors use groceries they already have and share extra ingr
 
 ## First visit
 
-The opening uses a clearly marked example kitchen. Tap **See what I can cook** to make a skillet frittata with eggs and oil. **Include spinach** shows how the recipe changes after an optional neighbor pickup. **Add my first ingredient** opens the regular Add food form. **Skip** goes directly to My Kitchen. The example runs offline with a bundled image and a prepared recipe. Selecting spinach only changes the example.
+A three-step walkthrough follows three tomatoes from a neighbor’s kitchen to a pasta dinner and an extra portion to share. Each example is labeled and includes a bundled photo. Use **Next** and **Back** to move through the example. **Explore nearby food** or **Skip** opens the listings with **Share food** in reach. Completing the walkthrough never posts, requests, or saves an example item.
 
-Finishing or skipping saves the first-visit preference on the device. My Kitchen has a **Replay the dinner example** link at the bottom. The presentation can also start at `/welcome`. The separate recipe generator screen on this branch is a teammate integration point.
+Returning users go straight to Nearby food. Both Nearby food and My Kitchen offer **Replay walkthrough** at the bottom. The presentation can also start at `/welcome`. The recipe in the walkthrough is a prepared example. The separate recipe generator screen on this branch is a teammate integration point.
 
-## Why the first visit starts with dinner
+## Why the walkthrough follows one meal
 
-Our initial audience is students who cook for themselves near campus. Our hypothesis is that someone deciding what to eat tonight gets value from seeing a meal they can already make, even on an evening when nobody shares food. A U.S. young-adult survey found that 53% reported using containers to save extra food and 19% reported giving it away. A separate campus sharing trial documented trust and physical access as barriers. These are published observations from other populations. [U.S. young-adult study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12538431/) · [Campus sharing study](https://pure.coventry.ac.uk/ws/files/11039388/Consumer_food_waste_behaviour_in_universities.pdf)
+Our initial audience is students cooking for themselves near campus. A campus sharing trial identified trust and pickup access as barriers. A U.S. young-adult survey also documented people saving excess food at home and giving it away. These findings motivated showing quantity, pickup area, and timing first, then showing how the recipient could use and share the food. [Campus sharing study](https://pure.coventry.ac.uk/ws/files/11039388/Consumer_food_waste_behaviour_in_universities.pdf) · [U.S. young-adult study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12538431/)
 
-We applied Google’s APM approach of identifying a user need and weighing trade-offs. A listings-first opening would depend on someone nearby having the right food. A pantry setup form would require work before showing a benefit. The example gives the cook a meal in one tap and gives the neighbor’s ingredient an explicit pickup condition, a distinction also visible in Olio’s listing process. [Google APM guidance](https://www.google.com/about/careers/applications/stories/apm-application-process/) · [Olio pickup and listing flow](https://help.olioapp.com/en/articles/12158761-how-do-i-add-edit-and-remove-my-listings)
-
-**Usability test to run:** Give a first-time student 30 seconds to identify a meal they can make now, explain what would require pickup, and find how to add their own food without prompting. Record where they hesitate. This is a proposed test with students.
+Following Google’s APM guidance on user needs and trade-offs, the walkthrough prioritizes understanding both sides of one exchange. It can be skipped by anyone ready to browse or post. A proposed usability check is to ask a first-time student to explain what they can find, cook, and share, then find where to post extra food without prompting. [Google APM guidance](https://www.google.com/about/careers/applications/stories/apm-application-process/)
 
 ## Run locally
 
@@ -29,7 +27,7 @@ Open the Expo Go QR code on a phone, or press `w` for the browser. You can also 
 
 ## Demo path
 
-From My Kitchen, open **Leftovers** in the header → tap the add button → enter a name, amount, future expiration date (`YYYY-MM-DD`), and pickup area → optionally choose a photo and add notes → tap **Post to leftovers** → see the new item at the top of the dashboard. Tap **Pick for pickup** on any available listing → open **My picks** to review it → tap the picked button again to remove it.
+From **Nearby food**, tap **Share food** → enter a name, amount, future expiration date (`YYYY-MM-DD`), and pickup area → optionally choose a photo and add notes → tap **Post to leftovers** → see the new item at the top of the dashboard. Tap **Pick for pickup** on any available listing → open **My picks** to review it → tap the picked button again to remove it.
 
 Three sample listings give the dashboard something to show immediately. They are labeled internally as sample data and remain available after a restart. New posts and My picks are saved on the device using AsyncStorage. Photos selected from the library are compressed and saved with the listing as a data URI, so large photos may hit device storage limits; the form reports a save error if that happens. This is a local prototype: listings and picks are **not** synced between users or uploaded to a server. Picking an item does not reserve it for others, and pickup arrangements are not implemented.
 
