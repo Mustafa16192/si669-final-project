@@ -4,15 +4,13 @@ PantryShare helps neighbors use groceries they already have and share extra ingr
 
 ## First visit
 
-A three-step walkthrough follows three tomatoes from a neighbor’s kitchen to a pasta dinner and an extra portion to share. Each example is labeled and includes a bundled photo. Use **Next** and **Back** to move through the example. **Explore nearby food** or **Skip** opens the listings with **Share food** in reach. Completing the walkthrough never posts, requests, or saves an example item.
+The welcome screen explains PantryShare in one sentence. **Browse nearby food** opens the local listings, where **Share food** lets someone offer extra groceries or meals. Returning users go straight to the listings. **About PantryShare** in Nearby food and My Kitchen reopens the welcome screen.
 
-Returning users go straight to Nearby food. Both Nearby food and My Kitchen offer **Replay walkthrough** at the bottom. The presentation can also start at `/welcome`. The recipe in the walkthrough is a prepared example. The separate recipe generator screen on this branch is a teammate integration point.
+## Why the welcome starts with sharing
 
-## Why the walkthrough follows one meal
+Students can open PantryShare with food to give away or while looking for something to eat. The welcome names both uses and sends everyone directly to the listings, where both actions are available. The recipe generator on this branch is still a teammate integration point.
 
-Our initial audience is students cooking for themselves near campus. A campus sharing trial identified trust and pickup access as barriers. A U.S. young-adult survey also documented people saving excess food at home and giving it away. These findings motivated showing quantity, pickup area, and timing first, then showing how the recipient could use and share the food. [Campus sharing study](https://pure.coventry.ac.uk/ws/files/11039388/Consumer_food_waste_behaviour_in_universities.pdf) · [U.S. young-adult study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12538431/)
-
-Following Google’s APM guidance on user needs and trade-offs, the walkthrough prioritizes understanding both sides of one exchange. It can be skipped by anyone ready to browse or post. A proposed usability check is to ask a first-time student to explain what they can find, cook, and share, then find where to post extra food without prompting. [Google APM guidance](https://www.google.com/about/careers/applications/stories/apm-application-process/)
+The initial research included a campus sharing study that identified pickup access and trust as barriers, a U.S. survey of young adults’ food-saving habits, and Google’s APM guidance on choosing a user need and weighing trade-offs. Our proposed first-use check is to ask a student what PantryShare does and where they would go to find or offer food. [Campus sharing study](https://pure.coventry.ac.uk/ws/files/11039388/Consumer_food_waste_behaviour_in_universities.pdf) · [U.S. young-adult study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12538431/) · [Google APM guidance](https://www.google.com/about/careers/applications/stories/apm-application-process/)
 
 ## Run locally
 

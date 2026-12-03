@@ -39,8 +39,8 @@ export default function Leftovers() {
     <View style={styles.cards}>{visible.map(item => <ListingCard key={item.id} item={item} picked={pickedIds.includes(item.id)} disabled={!ready || pickBusy} onPick={() => pick(item)} />)}</View>
     {ready && visible.length === 0 ? <View style={styles.empty}><Text style={styles.emptyEmoji}>🌱</Text><Text style={styles.emptyTitle}>{category === 'My picks' ? 'No food picked yet' : 'Nothing in this category yet'}</Text><Text style={styles.emptyCopy}>{category === 'My picks' ? 'Browse the table and pick something you would like.' : 'Be the first to add something good.'}</Text><ActionButton label={category === 'My picks' ? 'Browse all food' : 'Share food'} icon="arrow-forward" onPress={() => category === 'My picks' ? setCategory('All') : router.push('/share')} /></View> : null}
     <View style={styles.bottomNote}><Ionicons name="information-circle-outline" size={18} color={colors.muted} /><Text style={styles.bottomText}>Picking food saves it on this device for your demo. It does not reserve the item for other people. Confirm availability, ingredients, and pickup directly with your neighbor.</Text></View>
-    <Pressable accessibilityRole="button" onPress={() => router.replace('/welcome')} style={styles.replay}>
-      <Text style={styles.chipText}>Replay walkthrough</Text>
+    <Pressable accessibilityRole="button" onPress={() => router.replace('/welcome')} style={styles.aboutLink}>
+      <Text style={styles.chipText}>About PantryShare</Text>
     </Pressable>
   </Page>;
 }
@@ -111,7 +111,7 @@ const styles = StyleSheet.create({
   emptyEmoji: { fontFamily: fonts.regular, fontSize: 40 },
   emptyTitle: { color: colors.green, fontSize: 19, fontFamily: fonts.extrabold },
   emptyCopy: { color: colors.muted, marginBottom: 8 },
-  replay: { minHeight: 44, alignItems: 'center', justifyContent: 'center', marginTop: 8 },
+  aboutLink: { minHeight: 44, alignItems: 'center', justifyContent: 'center', marginTop: 8 },
   bottomNote: { flexDirection: 'row', gap: 8, padding: 16, marginTop: 14 },
   bottomText: { fontFamily: fonts.regular, flex: 1, color: colors.muted, lineHeight: 18, fontSize: 12 },
 });
